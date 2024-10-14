@@ -1,5 +1,3 @@
-* English|[中文](README_zh.md)
-* 
 ## Introduction
 
 tank-websocket.js is a stable websocket client plugin with some really cool features
