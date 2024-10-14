@@ -1,5 +1,3 @@
-* [English](README_zh.md)|中文
-
 ## 描述
 
 tank-websocket.js 是一个稳定的websocket客户端插件，具有一些非常酷的特性
